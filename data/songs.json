@@ -1,0 +1,50 @@
+[
+  {
+    "id": "langit",
+    "title": "Langit Pastel",
+    "artist": "ImMusic Studio",
+    "bpm": 92,
+    "duration": 15.7,
+    "src": "assets/audio/langit.wav"
+  },
+  {
+    "id": "senja",
+    "title": "Senja Navy",
+    "artist": "ImMusic Studio",
+    "bpm": 76,
+    "duration": 18.9,
+    "src": "assets/audio/senja.wav"
+  },
+  {
+    "id": "hujan",
+    "title": "Hujan Merah Muda",
+    "artist": "ImMusic Studio",
+    "bpm": 84,
+    "duration": 14.3,
+    "src": "assets/audio/hujan.wav"
+  },
+  {
+    "id": "awan",
+    "title": "Awan Krim",
+    "artist": "ImMusic Studio",
+    "bpm": 100,
+    "duration": 19.2,
+    "src": "assets/audio/awan.wav"
+  },
+  {
+    "id": "kopi",
+    "title": "Kopi Pagi",
+    "artist": "ImMusic Studio",
+    "bpm": 118,
+    "duration": 14.2,
+    "src": "assets/audio/kopi.wav"
+  },
+  {
+    "id": "kunang",
+    "title": "Kunang-Kunang",
+    "artist": "ImMusic Studio",
+    "bpm": 108,
+    "duration": 22.2,
+    "src": "assets/audio/kunang.wav"
+  }
+]

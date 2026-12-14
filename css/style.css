@@ -1,0 +1,28 @@
+:root { --navy:#232b55; --blue:#bfd7f5; --pink:#f7c6d9; --cream:#fff6e5; }
+* { box-sizing: border-box; }
+body { margin:0; font-family:Nunito,sans-serif; background:var(--cream); color:var(--navy); padding-bottom:190px; }
+header { display:flex; gap:12px; align-items:center; background:var(--navy); color:var(--cream); padding:calc(16px + env(safe-area-inset-top)) 20px 16px; border-radius:0 0 32px 32px; }
+h1,h2 { font-family:'Baloo 2',cursive; margin:0; }
+header p { margin:0; color:var(--pink); }
+main { display:grid; gap:24px; padding:20px; max-width:1000px; margin:auto; }
+@media (min-width:760px) { main { grid-template-columns:1fr 1fr; align-items:start; } }
+input[type=search], select, button { font:inherit; color:var(--navy); border:2px solid var(--navy); border-radius:99px; padding:8px 14px; background:#fff; }
+input[type=search] { width:100%; margin:12px 0; }
+button { cursor:pointer; background:var(--pink); font-weight:700; }
+:focus-visible { outline:3px solid #6b8fd6; outline-offset:2px; }
+ul { list-style:none; margin:0; padding:0; }
+.track { display:flex; justify-content:space-between; width:100%; text-align:left; background:transparent; border-color:transparent; border-radius:16px; font-weight:400; }
+.track small { display:block; }
+.track:hover { background:var(--pink); }
+.track.on { background:var(--blue); border-color:var(--navy); }
+.lab { background:var(--blue); border-radius:28px; padding:20px; }
+.controls { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+#bars { display:flex; align-items:flex-end; gap:6px; height:150px; }
+.bar { flex:1; display:flex; align-items:flex-end; justify-content:center; background:var(--cream); border-radius:12px 12px 4px 4px; font-size:12px; overflow:hidden; }
+.bar.active { background:var(--pink); outline:2px solid var(--navy); }
+footer { position:fixed; bottom:0; left:0; right:0; background:var(--navy); color:var(--cream); padding:12px 20px calc(12px + env(safe-area-inset-bottom)); border-radius:28px 28px 0 0; }
+.meta { display:flex; justify-content:space-between; }
+#seek { width:100%; accent-color:var(--pink); }
+.buttons { display:flex; justify-content:center; gap:16px; }
+.buttons button { min-width:56px; }
+#play { background:var(--blue); }
